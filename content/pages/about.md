@@ -5,7 +5,7 @@ date: 2022-08-03T10:44:00+00:00
 
 # Rohit who?
 
-A 29-year-old guy, born and raised in Mandi Dabwali, a small town in North India. I earn my share of food by writing and marketing for people. Here are some things that define who I am:
+A 30-year-old guy, born and raised in Mandi Dabwali, a small town in North India. I earn my share of food by writing and marketing for people. Here are some things that define who I am:
 
 ## I Read
 I read almost anything and everything. I like reading books and blogs, comments and product guides, 50-year-old sales pages, and billboards. 
