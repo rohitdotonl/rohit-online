@@ -28,6 +28,10 @@ This handbook is the internal source of truth for adding and editing content on 
 - Run `pnpm build` before shipping content changes.
 - If you change authoring behavior, update the matching handbook docs in the same change.
 
+## Publishing
+
+Push to `main` to publish. GitHub Actions runs the tests, builds the site into `_site`, and deploys it to Cloudflare Workers. Check the **Deploy to Cloudflare** workflow to see whether the update is live. The workflow also deploys the redirect from `www.rohit.onl` to `rohit.onl`.
+
 ## When This Handbook Must Be Updated
 
 Review the handbook whenever changes touch:
@@ -40,7 +44,8 @@ Review the handbook whenever changes touch:
 - `content/pages/posts.njk`
 - `feed.njk`
 - `eleventy.config.cjs`
-- `netlify.toml` when feed edge behavior changes
+- `cloudflare/site.mjs` and `wrangler.jsonc` when feed routing or headers change
+- `.github/workflows/deploy.yml` when publishing changes
 - `package.json` when authoring/build commands change
 
 ## Reusable Snippets

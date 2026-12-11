@@ -16,6 +16,8 @@ Yes. The feed is rebuilt from `collections.publishedPosts` every time the site i
 
 In practice, that means a newly published post appears in `/feed/` after the next successful deploy.
 
+Cloudflare serves `/feed/` as Atom XML. The old feed URLs `/feed.xml` and `/feed/?type=rss` permanently redirect there.
+
 ## If I edit a post after publishing it, what changes in the feed?
 
 The entry content changes because the feed includes the rendered post body.
