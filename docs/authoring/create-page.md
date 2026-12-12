@@ -34,6 +34,7 @@ Pages are a little more flexible than posts.
 
 - If the body does not start with a heading, the layout will print the front matter title for you.
 - If the body starts with `# Heading`, the layout will use that heading and skip the automatic page title.
+- Add `hideTitle: true` to the front matter to show no heading at all. The `title` is still used for the browser tab.
 - Use Markdown for most content and raw HTML only when it helps.
 
 ## 5. Decide Whether It Belongs in Navigation
