@@ -10,7 +10,6 @@ Add, remove, or reorder entries in the `navigation` array:
 navigation: [
   { label: "Home", url: "/" },
   { label: "Blog", url: "/posts/" },
-  { label: "Code", url: "/code/" },
   { label: "More", url: "/more/" },
 ]
 ```

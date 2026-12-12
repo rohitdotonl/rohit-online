@@ -6,6 +6,7 @@ date: 2025-01-29T08:08:00+00:00
 # Everything else:
 
 
+- [Code](/code/)
 - [Contact](/contact/)
 - [What I use](/uses/)
 - [What next?](/next/)

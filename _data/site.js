@@ -12,7 +12,6 @@ module.exports = {
   navigation: [
     { label: "Home", url: "/" },
     { label: "Blog", url: "/posts/" },
-    { label: "Code", url: "/code/" },
     { label: "More", url: "/more/" },
     { label: "Help me find something", url: "/find/" },
   ],
