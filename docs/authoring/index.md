@@ -30,7 +30,11 @@ This handbook is the internal source of truth for adding and editing content on 
 
 ## Publishing
 
-Push to `main` to publish. GitHub Actions runs the tests, builds the site into `_site`, and deploys it to Cloudflare Workers. Check the **Deploy to Cloudflare** workflow to see whether the update is live. The workflow also deploys the redirect from `www.rohit.onl` to `rohit.onl`.
+Push to `main` to publish. GitHub Actions runs the tests, builds the site into `_site`, and deploys it to Cloudflare Workers. Check the **Deploy to Cloudflare** workflow to see whether the update is live. The workflow also deploys the redirect from `www.rohit.onl` to `rohit.onl`, and the projects page at `code.rohit.onl`.
+
+## Code Projects Page
+
+`code.rohit.onl` is a single hand-written HTML file at `code/index.html`, deployed as-is by `wrangler.code.jsonc`. Eleventy does not build it. To add a project, add an `<li>` to its list; nest a `<ul>` inside an item for sub-projects.
 
 ## When This Handbook Must Be Updated
 
