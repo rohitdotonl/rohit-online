@@ -5,4 +5,4 @@ hideTitle: true
 ---
 
 - [LexCore](https://github.com/rohitdotonl/lexcore): An English dictionary engine.
-	- [Dictionary plugin for Omarchy](https://github.com/rohitdotonl/dictionary) (built on top of LexCore)
+	- [Lemma](https://github.com/rohitdotonl/lemma): Dictionary plugin for Omarchy (built on top of LexCore)
